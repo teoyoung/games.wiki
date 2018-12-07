@@ -1,1 +1,6 @@
-Welcome to the games wiki!
+## Task
+
+### Minus
+
+- [ ] Рестарт уровней
+- [ ] Подсветка игрока
